@@ -1,0 +1,3 @@
+Welcome to the woocommerce-read-little wiki!
+
+Read a Little for WooCommerce is a simple plugin designed for WooCommerce stores that sell books. It adds a customizable "Read a Little" button to book product pages, allowing customers to preview content before purchasing. The plugin provides an easy-to-use settings page for configuring the button’s style, position, and more, directly from the WordPress admin dashboard.
